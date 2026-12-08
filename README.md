@@ -4,6 +4,6 @@ um programa python que desenha o triângulo de sierpinsk com minha primeira conf
 - nixpkgs
 - python3 ou superior
 # como rodar:
-cd triangulo
-nix-shell
+cd triangulo &&
+nix-shell &&
 python main.py
